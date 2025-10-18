@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatly - Connect Freely</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+<h1>Welcome to Chatly</h1>
+<p>Your new global messaging experience.</p>
+
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="name" placeholder="Your Name">
+    <input type="text" name="message" placeholder="Your Message"></input>
+    <button type="submit">Send</button>
+</form>
+
+{% if error %}
+<p style="color:red;">{{ error }}</p>
+{% endif %}
+
+{% if user_name and user_message %}
+<hr>
+<h2>Hello, {{ user_name }} 👋</h2>
+<p>Thanks for trying Chatly!</p>
+{% endif %}
+</body>
+</html>

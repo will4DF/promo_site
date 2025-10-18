@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    text-align: center;
+    padding: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+input, textarea {
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    resize: none; /* prevent resizing the textarea */
+}
+
+textarea {
+    height: 100px; /* make it larger than input */
+}
+
+button {
+    background-color: #25D366; /* WhatsApp green */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #128C7E;
+}
+
+h1 {
+    color: #075E54;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #075E54;
+}
+
+p {
+    color: #333;
+}
